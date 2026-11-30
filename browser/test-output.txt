@@ -1,0 +1,17 @@
+Native integration checks (local macOS)
+$ make test
+python3 -m unittest discover -s tests -v
+test_active_expiry_without_reads (test_cache.Tests.test_active_expiry_without_reads) ... ok
+test_concurrent_clients_and_slow_reader (test_cache.Tests.test_concurrent_clients_and_slow_reader) ... ok
+test_expiry_and_overwrite_clears_ttl (test_cache.Tests.test_expiry_and_overwrite_clears_ttl) ... ok
+test_fragmentation_pipeline_binary_and_halfclose (test_cache.Tests.test_fragmentation_pipeline_binary_and_halfclose) ... ok
+test_malformed_and_expiry_validation (test_cache.Tests.test_malformed_and_expiry_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.289s
+
+OK
+
+WebAssembly core checks (Node)
+$ node scripts/test_browser.mjs
+resp-cache: 9 WebAssembly behavior checks passed (actual C core; Node runtime).

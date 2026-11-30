@@ -4,7 +4,11 @@ A toy Redis-style in-memory string cache with incremental RESP2 framing, a non-b
 
 [Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Captured demo](docs/demo.txt)
 
-![Captured real run, rendered as a generated transcript figure](docs/assets/demo.png)
+[Live browser lab](https://resp-cache.pages.dev) · [Proof and screenshots](docs/PROOF.md) · [Deployment](docs/DEPLOYMENT.md)
+
+![Actual Chrome screenshot of the live C/WebAssembly lab](docs/assets/browser-demo.png)
+
+Runs the actual C RESP parser, command dispatcher, key table and monotonic expiration logic. State is private to one tab, with active expiration ticks. It does not start the native poll/TCP listener or provide shared persistent storage.
 
 ## Build and run
 
@@ -37,4 +41,4 @@ Original implementation for this project; protocol and operating-system semantic
 - [RESP protocol](https://redis.io/docs/latest/develop/reference/protocol-spec/)
 - [Redis expiration semantics](https://redis.io/docs/latest/commands/expire/)
 
-MIT-licensed code. No upstream server, cache or shell implementation was copied. These native programs require OS sockets/processes and are not Cloudflare Pages applications.
+MIT-licensed code. No upstream server, cache or shell implementation was copied. The native executable requires POSIX APIs; the linked Cloudflare lab runs its C core through WebAssembly with the scope described above.

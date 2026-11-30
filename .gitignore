@@ -2,3 +2,6 @@ build/
 __pycache__/
 *.pyc
 .DS_Store
+site/
+.wrangler/
+node_modules/

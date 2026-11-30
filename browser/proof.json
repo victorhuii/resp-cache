@@ -1,0 +1,24 @@
+{
+  "verified_at_utc": "2026-11-30T14:38:28.257550+00:00",
+  "toolchain": "Emscripten 7.0.1",
+  "evidence_scope": "Native integration tests on macOS; actual C WebAssembly behavior tests in Node. No native sockets, threads, or subprocesses in the browser.",
+  "sha256": {
+    "browser/404.html": "17e979e5e42089c8387ae30ee2f3db37a4924d91461f23642b4d5da30517f2a2",
+    "browser/EMSCRIPTEN_LICENSE.txt": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86",
+    "browser/app.mjs": "2687517f5573212511a6c08461b90fdb615d6fdab19eae716cace65fe56ea664",
+    "browser/bridge.c": "52b76b0c68c42fc0cb7c0b48fbe90f99f89dc9f723b71ded5694bdd0ea189ed3",
+    "browser/config.json": "908a59b59a0e713d4e926623d71e7ec265e66100c869bb90dfa95e52b24f0251",
+    "browser/engine.mjs": "a60a94c9e160cd01bc325bb1b8060512d1cc41e981f869e4d77d4aff2e82ff5f",
+    "browser/engine.wasm": "fbd56ecea124bd8e79346d3ec333be2ff7112fa87aae19a0d6191c827415b3f7",
+    "browser/index.html": "955e7002b32b146051a28f6dd4d94e7fae39178aba21d9b27b63bd270456efcf",
+    "browser/style.css": "01204a3f965d7f7722fec16685b122e875f84050df791b795e61cf0c0a3c6e14",
+    "browser/test-output.txt": "4c40b1f12422f201c127e8df5f75873e28abebf2d46622786d5d5a79543ee06d",
+    "browser/worker.mjs": "4edc23c698ce7d147f898c79ea34cbef49833b130fb1ac05ea7e82643bcdec27",
+    "scripts/build_site.py": "2f0c5f37ab24925587454939a48a1329ccd9d4d3f765436f730d54e89b485508",
+    "scripts/compile_browser.py": "1b72901fb48524ecf19028a2fa81ad3865422ce2037e1cbbf8bf9c0bb308caf8",
+    "scripts/record_proof.py": "ab7ba4b6a12a6226bc96e5b0c145511b0a0c75aa1d1fcdca8ddf7af8d913549e",
+    "scripts/test_browser.mjs": "13204212a5fbe8a28f7724d9f2faef3b73e0e3eecd2c5e297a96511db340b97d",
+    "scripts/test_ui.mjs": "0f96d8dc41bbcb1e44289b5ca3212a2ed2ecc68f8686bb35c654ca4e2711080c",
+    "src/server.c": "939fe734934d57d228fe1ac59f831396dc089a4930f0cd5c6da324bba370b5e4"
+  }
+}

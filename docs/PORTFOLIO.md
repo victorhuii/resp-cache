@@ -18,3 +18,11 @@ Readiness-based I/O, incremental protocol parsing, pipelining, fair work budgets
 - Implemented and tested per-client incremental resp buffers and lazy and active monotonic expiry with documented limits.
 
 [Captured run](demo.txt) · [Verification](VERIFICATION.md) · [Generated result figure](assets/verification.svg). This figure summarizes test evidence; it is not a browser screenshot or performance benchmark.
+
+## Live browser lab
+
+[Try it](https://resp-cache.pages.dev) · [Proof](PROOF.md) · [Browser screenshot](assets/browser-demo.png)
+
+Runs the actual C RESP parser, command dispatcher, key table and monotonic expiration logic. State is private to one tab, with active expiration ticks. It does not start the native poll/TCP listener or provide shared persistent storage.
+
+The WebAssembly bridge includes the native source directly to keep parser and algorithm behavior shared. Plain HTML/CSS and one worker avoid framework overhead; separate native and browser checks make the runtime boundary reviewable.
