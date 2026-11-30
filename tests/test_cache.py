@@ -36,6 +36,8 @@ class Tests(unittest.TestCase):
  def test_active_expiry_without_reads(self):
   before=self.call('DBSIZE');self.call('SET','active','x','PX',30);time.sleep(.9);self.assertEqual(self.call('DBSIZE'),before)
  def test_malformed_and_expiry_validation(self):
+  for port in ['invalid','-1','65536','999999999999999999999999']:
+   self.assertEqual(subprocess.run([str(ROOT/'build/server'),port],capture_output=True).returncode,2)
   for raw in [b'*0\r\n',b'*1\r\n$999999\r\n',b'*1\r\n$-1\r\n',b'bad\r\n']:
    with self.connect() as s:
     s.sendall(raw)

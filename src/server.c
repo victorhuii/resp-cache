@@ -278,7 +278,17 @@ static int nonblock(int fd) {
   return fcntl(fd, F_SETFL, fcntl(fd, F_GETFL, 0) | O_NONBLOCK);
 }
 int main(int argc, char **argv) {
-  int port = argc > 1 ? atoi(argv[1]) : 6379;
+  int port = 6379;
+  if (argc > 2)
+    return 2;
+  if (argc == 2) {
+    char *end;
+    errno = 0;
+    long value = strtol(argv[1], &end, 10);
+    if (errno || !*argv[1] || *end || value < 0 || value > 65535)
+      return 2;
+    port = (int)value;
+  }
   if (port < 0 || port > 65535)
     return 2;
   signal(SIGPIPE, SIG_IGN);
