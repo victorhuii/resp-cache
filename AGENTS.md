@@ -1,0 +1,1 @@
+Preserve the explicit protocol/grammar subset in PROJECT_SCOPE.md. Keep bounds and failure handling visible. Do not add frameworks or replace the handwritten parser. Run make test and sanitizer checks for source changes. Do not claim production readiness or full HTTP/Redis/POSIX conformance. Use lowercase commits.

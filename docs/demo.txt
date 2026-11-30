@@ -1,0 +1,14 @@
+Captured real local run; ephemeral port omitted.
+
+> PING
+b'PONG'
+> SET greeting hello PX 1000
+b'OK'
+> GET greeting
+b'hello'
+> PTTL greeting
+1000
+> DEL greeting
+1
+> GET greeting
+None
